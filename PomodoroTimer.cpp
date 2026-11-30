@@ -19,7 +19,7 @@ int main(int argc, char* argv[]){
         int number;
 
         std::cout << "Welcome to the Pomodoro Timer!\n";
-        std::cout << "Enter a time in seconds: ";
+        std::cout << "Enter how many cycles you want to do: ";
 
         if (!(std::cin >> number)) {
             // c++ is dumb, this means, do the assigemnt anyways and if does not work, then do the code in the if statement
@@ -28,7 +28,7 @@ int main(int argc, char* argv[]){
         }
 
         std::cout << "Timer starts now" << "\n";
-        int secondsLeft = number;
+        int secondsLeft = number * 25; // Assuming each cycle is 25 seconds
 
         while (secondsLeft > 0) {
             // Display time
